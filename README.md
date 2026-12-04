@@ -1,3 +1,3 @@
-# ⭐️ 포트폴리오 => [Click!](./정의찬_포트폴리오.pdf)
+# ⭐️ 포트폴리오 => [Click!](https://uichan01.github.io/portfolio/#cover)
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=uichan01)](https://solved.ac/uichan01/)
